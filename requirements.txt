@@ -1,0 +1,7 @@
+easyocr
+torch
+openai
+numpy
+pandas
+Pillow
+scipy

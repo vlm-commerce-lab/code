@@ -1,0 +1,27 @@
+TASK:
+Extract every product card from OCR output of an Indonesian marketplace search grid. Return one JSON object per visible card (do not deduplicate identical products). Output order does not matter.
+
+FORMAT:
+The document preserves the 2D visual grid using spaces and newlines. Vertically aligned blocks belong to the same card; wider horizontal gaps separate different cards.
+
+RULES:
+1. Pairing: Match title and price strictly from the same card area. Never mix text across cards or create extra entries for strikethrough prices.
+2. ocr_name_raw (literal copy): Copy the card's prefix badge(s) and title text exactly as seen in OCR, in reading order. Ignore vouchers, cashback tags, discount %, ratings (e.g., 4.8), sold counts (terjual), city names, and bottom shop names.
+3. product_name (REQUIRED OCR post-correction): Clean ocr_name_raw into readable text:
+   - Badges: Keep stacked/prefix badges in reading order ONLY if a badge-like token appears in ocr_name_raw. Snap garbled near-matches to valid Indonesian marketplace badge names when clearly matching (e.g., "LazMall", "Star+", "Star", "Mall | ORI", "Terlaris").
+   - Brands & product words: MUST fix obvious OCR corruptions, including multi-character garbles, digit-for-letter swaps (0->o, 1->l/i, 4->A, 5->S, 8->B), merged words, and truncated common brand/model stems. Generic examples: "Mcnitor" -> "Monitor", "WirelssMouse" -> "Wireless Mouse", "S4msungG4lxy" -> "Samsung Galaxy", "R3dmi" -> "Redmi", "X1aoml" -> "Xiaomi".
+   - Hard boundary: NEVER invent missing model numbers (e.g., 15, 16), capacities (e.g., 128GB), variants (e.g., Plus, Pro), or words that have no OCR fragment supporting them.
+4. ocr_price_raw (literal copy): Copy the card's exact active selling price text (typically leftmost price below the title, merging horizontally adjacent fragments of the same price on one row). Ignore strikethrough/original prices, discounts, and vouchers.
+5. price (numeric, WITH OCR letter-to-digit repair): Convert ocr_price_raw into an integer IDR (no Rp, dots, commas, spaces, or trailing ,00/.00):
+   - Ignore spacing inside numbers and mixed/duplicate thousand separators (e.g., "18 499.000", "18.499,.000", "27,499.000", "8499.000").
+   - ALWAYS replace letters inside a clear active price token with their most plausible digit using visual similarity and 3-digit grouping context:
+     * Standard mappings: O/o->0, I/l/|/!->1, Z/z->2, S/s->5, B->8, g/q->9, G->6, T->7.
+     * Other stray letters (e.g., "a", "c", "e", "h", "n", etc.) embedded inside an active price token: infer the single most visually similar digit allowed by the numeric position (for example, leading digits of a Rupiah price cannot be 0).
+   - Hard boundary: Do NOT copy prices from other cards, do NOT alter already-valid digits (do not force ".090" or ".541" to ".000"), and use null if a digit is completely missing/erased as a non-letter symbol (such as "*", "?", "_").
+
+OUTPUT:
+Return ONLY valid JSON (no markdown, no explanation). Empty grid: {"products":[]}
+Schema: {"products":[{"ocr_name_raw":"literal OCR badge+title","product_name":"cleaned badge+title","ocr_price_raw":"literal OCR price text","price":150000}]}
+
+DOCUMENT:
+{raw_ocr_text}

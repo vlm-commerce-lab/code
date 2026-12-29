@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+# screenshots are copyrighted and not redistributed
+data/*/images/
