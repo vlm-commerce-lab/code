@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG020",
+  "filename": "IMG020.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "monitor 19inch komputer desktop",
+      "price_text": "Rp395.000",
+      "normalized_price": 395000
+    },
+    {
+      "card_position": 2,
+      "product_name": "LazFlash LazMall Xiaomi Monitor A27I 2026 | Fast Ips with Fhd...",
+      "price_text": "Rp1.998.000",
+      "normalized_price": 1998000
+    },
+    {
+      "card_position": 3,
+      "product_name": "LazFlash LazMall Xiaomi Gaming Monitor G24I 2026 | Fast Ips Fhd...",
+      "price_text": "Rp1.998.000",
+      "normalized_price": 1998000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Varro 22\" Inch Led Monitor Gaming Monitor Ips 100Hz Full Hd 1080P",
+      "price_text": "Rp925.000",
+      "normalized_price": 925000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Monitor Msi Pro Mp251L E2 Full Hd 25\" Inch 120Hz",
+      "price_text": "Rp1.325.000",
+      "normalized_price": 1325000
+    },
+    {
+      "card_position": 6,
+      "product_name": "LED Monitor Samsung 19\" Inch S19A330 HDMI LS19A330NHEXXD...",
+      "price_text": "Rp524.600",
+      "normalized_price": 524600
+    },
+    {
+      "card_position": 7,
+      "product_name": "Animax Sakura LED Monitor 22 inch layar komputer Gaming Monitor",
+      "price_text": "Rp899.000",
+      "normalized_price": 899000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Led Monitor Msi Mp251 E14L 25\" Ips Full Hd 144Hz",
+      "price_text": "Rp1.375.000",
+      "normalized_price": 1375000
+    }
+  ]
+}

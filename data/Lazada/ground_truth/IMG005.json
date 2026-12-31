@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG005",
+  "filename": "IMG005.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Special Promotion Samsung Galaxy A56 5g 8/256Gb - 12/256Gb | 50 M...",
+      "price_text": "Rp99.999",
+      "normalized_price": 99999
+    },
+    {
+      "card_position": 2,
+      "product_name": "Special Promotion Infinix Smart 20 4/64Gb - up to 8Gb Extended Ram -...",
+      "price_text": "Rp89.500",
+      "normalized_price": 89500
+    },
+    {
+      "card_position": 3,
+      "product_name": "Special Promotion Realme Note 80 4Gb+8Gb* | 128Gb (Tough Design) |...",
+      "price_text": "Rp89.000",
+      "normalized_price": 89000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Cod Poco C71 (4+4Gb/128Gb) Cadas Performance | Cadas 6.88\" 120Hz...",
+      "price_text": "Rp86.500",
+      "normalized_price": 86500
+    },
+    {
+      "card_position": 5,
+      "product_name": "Used Old School Nokia King 2017 Hp, Suitable for Use",
+      "price_text": "Rp38.000",
+      "normalized_price": 38000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Samsung J2 plum phone normal cheap use siyep",
+      "price_text": "Rp60.000",
+      "normalized_price": 60000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Promo 11:11 Samsung Galaxy A17 [8/128Gb] - | Ai Smartphone |...",
+      "price_text": "Rp119.999",
+      "normalized_price": 119999
+    },
+    {
+      "card_position": 8,
+      "product_name": "LazMall [ONLINE EXCLUSIVE!] OPPO A6t 4/64GB | 4/128GB |...",
+      "price_text": "Rp2.648.000",
+      "normalized_price": 2648000
+    }
+  ]
+}

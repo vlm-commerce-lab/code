@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG009",
+  "filename": "IMG009.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Come On, Hurry up and Order, Don'T Miss the Opportunity to Get Your...",
+      "price_text": "Rp25.500",
+      "normalized_price": 25500
+    },
+    {
+      "card_position": 2,
+      "product_name": "Come On, Hurry Up, Don'T Miss the Opportunity to Get Your Dream...",
+      "price_text": "Rp25.500",
+      "normalized_price": 25500
+    },
+    {
+      "card_position": 3,
+      "product_name": "Anti-Scratch Iph ON E X / Iph ON E Xr / Iph ON E XS Max Anti-Scratch Skin...",
+      "price_text": "Rp10.000",
+      "normalized_price": 10000
+    },
+    {
+      "card_position": 4,
+      "product_name": "iPhone 6 6+ 7 7+ 8 8+ X XS Xr Xsmax 11 11 Pro 11 Pro Max 12 12 Mini 12...",
+      "price_text": "Rp9.580",
+      "normalized_price": 9580
+    },
+    {
+      "card_position": 5,
+      "product_name": "IPHONE 11 IPHONE 11 PRO IPHONE 11 PRO MAX ANTI GORES HYDROG...",
+      "price_text": "Rp19.991",
+      "normalized_price": 19991
+    },
+    {
+      "card_position": 6,
+      "product_name": "HP SAMSUNG J1 ACE HP MURAH NORMAL SIAP PAKAI",
+      "price_text": "Rp180.000",
+      "normalized_price": 180000
+    },
+    {
+      "card_position": 7,
+      "product_name": "TABLET ADVAN SECOND MURAH TERJANGKAU BERKUALITAS BISA...",
+      "price_text": "Rp230.000",
+      "normalized_price": 230000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Second Inter 15 Original 128Gb",
+      "price_text": "Rp3.880.000",
+      "normalized_price": 3880000
+    }
+  ]
+}

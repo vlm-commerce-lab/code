@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG018",
+  "filename": "IMG018.png",
+  "source": "Tokopedia",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Samsung Galaxy S24+ 5G ...",
+      "price_text": "Rp13.690.000",
+      "normalized_price": 13690000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Samsung Galaxy A27 5G ...",
+      "price_text": "Rp6.599.000",
+      "normalized_price": 6599000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Samsung Galaxy A07 LTE ...",
+      "price_text": "Rp2.679.700",
+      "normalized_price": 2679700
+    },
+    {
+      "card_position": 4,
+      "product_name": "[ Robibois ] Samsung Galaxy ...",
+      "price_text": "Rp11.880.300",
+      "normalized_price": 11880300
+    },
+    {
+      "card_position": 5,
+      "product_name": "Samsung Galaxy A37 5G ...",
+      "price_text": "Rp6.499.000",
+      "normalized_price": 6499000
+    },
+    {
+      "card_position": 6,
+      "product_name": "[ 805gadget ] Samsung ...",
+      "price_text": "Rp8.233.800",
+      "normalized_price": 8233800
+    },
+    {
+      "card_position": 7,
+      "product_name": "Samsung Galaxy A35 5G ...",
+      "price_text": "Rp3.975.000",
+      "normalized_price": 3975000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Samsung Galaxy Z Flip7 ...",
+      "price_text": "Rp17.999.000",
+      "normalized_price": 17999000
+    },
+    {
+      "card_position": 9,
+      "product_name": "Samsung A54 5G / A53 ...",
+      "price_text": "Rp3.624.000",
+      "normalized_price": 3624000
+    },
+    {
+      "card_position": 10,
+      "product_name": "Samsung Galaxy Note 10 ...",
+      "price_text": "Rp5.500.000",
+      "normalized_price": 5500000
+    }
+  ]
+}

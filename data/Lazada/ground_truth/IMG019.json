@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG019",
+  "filename": "IMG019.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "LazMall 11.6 Inch Ultra-Thin Portable Monitor Led Full Hd Screen...",
+      "price_text": "Rp790.000",
+      "normalized_price": 790000
+    },
+    {
+      "card_position": 2,
+      "product_name": "LCD MONITOR 15 INCH NORMAL",
+      "price_text": "Rp275.000",
+      "normalized_price": 275000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Normal 15 Inch Wide/Square Lcd Monitor for Computers/Cctv",
+      "price_text": "Rp300.000",
+      "normalized_price": 300000
+    },
+    {
+      "card_position": 4,
+      "product_name": "LazMall Monitor LED advance AM-24B1 Full HD 1080p 75Hz 3ms HDM...",
+      "price_text": "Rp1.596.500",
+      "normalized_price": 1596500
+    },
+    {
+      "card_position": 5,
+      "product_name": "Led m ON Itor Computer Dell 18.5 or 19 Inch Wide Sec ON D 1 Month...",
+      "price_text": "Rp400.000",
+      "normalized_price": 400000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Hp 19 Inch Wide Screen Led Monitor",
+      "price_text": "Rp395.000",
+      "normalized_price": 395000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Quality Used 20 Inch Lcd/Led Monitor",
+      "price_text": "Rp455.000",
+      "normalized_price": 455000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Ready Stock Monitor 19 Inch Wide Mixed Brands",
+      "price_text": "Rp385.000",
+      "normalized_price": 385000
+    }
+  ]
+}

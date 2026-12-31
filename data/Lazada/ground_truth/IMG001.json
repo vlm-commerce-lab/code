@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG001",
+  "filename": "IMG001.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "LazMall Apple iPhone 15",
+      "price_text": "Rp14.499.000",
+      "normalized_price": 14499000
+    },
+    {
+      "card_position": 2,
+      "product_name": "LazMall Apple iPhone 18 Pro",
+      "price_text": "Rp27.249.000",
+      "normalized_price": 27249000
+    },
+    {
+      "card_position": 3,
+      "product_name": "LazMall Apple iPhone 18 Pro",
+      "price_text": "Rp26.999.000",
+      "normalized_price": 26999000
+    },
+    {
+      "card_position": 4,
+      "product_name": "LazMall Apple iPhone 18 Pro Max",
+      "price_text": "Rp29.999.000",
+      "normalized_price": 29999000
+    },
+    {
+      "card_position": 5,
+      "product_name": "LazMall Apple iPhone 16 Pro Max",
+      "price_text": "Rp24.999.000",
+      "normalized_price": 24999000
+    },
+    {
+      "card_position": 6,
+      "product_name": "LazMall Apple iPhone 18 Pro Max",
+      "price_text": "Rp30.499.000",
+      "normalized_price": 30499000
+    },
+    {
+      "card_position": 7,
+      "product_name": "LazMall Apple iPhone 18 Pro",
+      "price_text": "Rp27.749.000",
+      "normalized_price": 27749000
+    },
+    {
+      "card_position": 8,
+      "product_name": "LazMall Apple iPhone 18 Pro Max",
+      "price_text": "Rp29.499.000",
+      "normalized_price": 29499000
+    }
+  ]
+}

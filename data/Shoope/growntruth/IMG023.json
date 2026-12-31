@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG023",
+  "filename": "IMG023.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Star+ Remote tv Samsung smart tv The sero Solarcel...",
+      "price_text": "Rp699.000",
+      "normalized_price": 699000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Star+ Remote tv Samsung Original Disney+ Qled tv &...",
+      "price_text": "Rp699.000",
+      "normalized_price": 699000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Star+ REMOTE SMART TV SAMSUNG UHD QLED 4K...",
+      "price_text": "Rp125.800",
+      "normalized_price": 125800
+    },
+    {
+      "card_position": 4,
+      "product_name": "Star+ Remote tv samsung Crystal uhd 4k solar cell...",
+      "price_text": "Rp699.000",
+      "normalized_price": 699000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Remote TV Tenaga Surya Voice Control BN59-...",
+      "price_text": "Rp262.696",
+      "normalized_price": 262696
+    },
+    {
+      "card_position": 6,
+      "product_name": "Star+ Remote Android TV Samsung Original | BN59...",
+      "price_text": "Rp125.130",
+      "normalized_price": 125130
+    },
+    {
+      "card_position": 7,
+      "product_name": "Star+ Remote tv samsung smart tv solarcell original...",
+      "price_text": "Rp599.000",
+      "normalized_price": 599000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Star+ Remote tv samsung smart tv original dengan...",
+      "price_text": "Rp199.000",
+      "normalized_price": 199000
+    },
+    {
+      "card_position": 9,
+      "product_name": "Star NAUTIC - Compatible Hepa Filter samsung CFX-...",
+      "price_text": "Rp399.000",
+      "normalized_price": 399000
+    },
+    {
+      "card_position": 10,
+      "product_name": "Star+ Remote Remot TV Samsung Smart Magic...",
+      "price_text": "Rp29.980",
+      "normalized_price": 29980
+    }
+  ]
+}

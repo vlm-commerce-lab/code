@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG012",
+  "filename": "IMG012.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Star+ AC SAMSUNG 0.5 PK NEO ALPHA INVERTER...",
+      "price_text": "Rp3.599.000",
+      "normalized_price": 3599000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Star+ SAMSUNG Motor Drain Mesin Cuci 1 Tabun...",
+      "price_text": "Rp165.000",
+      "normalized_price": 165000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Star+ Samsung 55\" Crystal UHD 4K UE100F 4K Smart...",
+      "price_text": "Rp7.059.000",
+      "normalized_price": 7059000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Mall | ORI Samsung TV UA55M1EHAKXXD |...",
+      "price_text": "Rp7.199.000",
+      "normalized_price": 7199000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Mesin Cuci 1 Tabung 8kg Samsung WW 80...",
+      "price_text": "Rp5.770.000",
+      "normalized_price": 5770000
+    },
+    {
+      "card_position": 6,
+      "product_name": "SAMSUNG Mesin Cuci Top Loading 8KG...",
+      "price_text": "Rp2.799.000",
+      "normalized_price": 2799000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Mall | ORI Samsung Mesin Cuci Top Loading 8Kg | Ec...",
+      "price_text": "Rp2.639.000",
+      "normalized_price": 2639000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Dvd Dvd Rw Samsung Sata",
+      "price_text": "Rp176.400",
+      "normalized_price": 176400
+    },
+    {
+      "card_position": 9,
+      "product_name": "Mall | ORI Samsung Soundbar HW-T420 | T-...",
+      "price_text": "Rp1.699.000",
+      "normalized_price": 1699000
+    },
+    {
+      "card_position": 10,
+      "product_name": "Star+ SAMSUNG WA80F13S5CSE Mesin...",
+      "price_text": "Rp5.925.000",
+      "normalized_price": 5925000
+    }
+  ]
+}

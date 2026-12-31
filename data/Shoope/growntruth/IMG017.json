@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG017",
+  "filename": "IMG017.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Mall | ORI Changhong Mesin Cuci Smart Front Loading...",
+      "price_text": "Rp4.799.000",
+      "normalized_price": 4799000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Remot remote TV SAMSUNG LCD LED AA59...",
+      "price_text": "Rp20.000",
+      "normalized_price": 20000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Star+ SAMSUNG Mesin Cuci Top Load 1 Tabung...",
+      "price_text": "Rp3.048.000",
+      "normalized_price": 3048000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Mall | ORI MESIN CUCI 1 Tabung Top Loading...",
+      "price_text": "Rp2.830.410",
+      "normalized_price": 2830410
+    },
+    {
+      "card_position": 5,
+      "product_name": "Mall | ORI Samsung Soundbar HW-T420 | T-...",
+      "price_text": "Rp1.699.000",
+      "normalized_price": 1699000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Star+ Samsung 32\" HD TV HE501 Smart TV...",
+      "price_text": "Rp3.099.000",
+      "normalized_price": 3099000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Star+ TV LED Samsung Digital 32\" UA32T4001AK...",
+      "price_text": "Rp2.911.000",
+      "normalized_price": 2911000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Star+ Samsung Modul PCB Mesin Cuci WA70H4000...",
+      "price_text": "Rp345.500",
+      "normalized_price": 345500
+    },
+    {
+      "card_position": 9,
+      "product_name": "Star MESIN CUCI SAMSUNG 2 TABUNG -...",
+      "price_text": "Rp2.747.500",
+      "normalized_price": 2747500
+    },
+    {
+      "card_position": 10,
+      "product_name": "Star+ Mesin Cuci 1 Tabung SAMSUNG WA90H4200 9...",
+      "price_text": "Rp3.381.000",
+      "normalized_price": 3381000
+    }
+  ]
+}

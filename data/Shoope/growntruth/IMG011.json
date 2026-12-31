@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG011",
+  "filename": "IMG011.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "T-CON TICON SAMSUNG BN95-00952C (BN97-...",
+      "price_text": "Rp237.500",
+      "normalized_price": 237500
+    },
+    {
+      "card_position": 2,
+      "product_name": "Samsung GX-fm530CF ( baca dekripsi",
+      "price_text": "Rp35.000",
+      "normalized_price": 35000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Mall | ORI Samsung TV UA43U8000HKXXD |...",
+      "price_text": "Rp4.000.000",
+      "normalized_price": 4000000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Star+ AC 0.5PK Samsung Split Inverter...",
+      "price_text": "Rp3.900.000",
+      "normalized_price": 3900000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Star+ Remot Remote TV Samsung Smart LCD LED...",
+      "price_text": "Rp12.776",
+      "normalized_price": 12776
+    },
+    {
+      "card_position": 6,
+      "product_name": "Star+ Remote TV SAMSUNG LED LCD...",
+      "price_text": "Rp40.133",
+      "normalized_price": 40133
+    },
+    {
+      "card_position": 7,
+      "product_name": "Mall | ORI Samsung Soundbar HW-T420 2.1 C...",
+      "price_text": "Rp1.579.000",
+      "normalized_price": 1579000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Star+ AC Samsung 1/2 PK Inverter NEO Alpha Invert...",
+      "price_text": "Rp3.539.000",
+      "normalized_price": 3539000
+    },
+    {
+      "card_position": 9,
+      "product_name": "Star+ SAMSUNG SMART 1315D CRISTAL TV...",
+      "price_text": "Rp14.105",
+      "normalized_price": 14105
+    },
+    {
+      "card_position": 10,
+      "product_name": "Star+ SAMSUNG DV90T6240LB Mesin...",
+      "price_text": "Rp8.575.000",
+      "normalized_price": 8575000
+    }
+  ]
+}

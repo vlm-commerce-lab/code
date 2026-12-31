@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG018",
+  "filename": "IMG018.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Sivatel Led Monitor 32 Inch Fhd Ready Digital Tv Cheap Promo...",
+      "price_text": "Rp890.010",
+      "normalized_price": 890010
+    },
+    {
+      "card_position": 2,
+      "product_name": "Monitor LCD 19 inch tanpa kaki",
+      "price_text": "Rp300.000",
+      "normalized_price": 300000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Lcd Pc Monitor/16 Inch Led Pc Cpu Monitor Thin Line Screen",
+      "price_text": "Rp150.000",
+      "normalized_price": 150000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Lg Led 22 Inch 22\" Monitor with Clear Screen, Elegant Design, Suitable for...",
+      "price_text": "Rp550.000",
+      "normalized_price": 550000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Monitor Samsung Led Curved 27\" S27D396 100Hz Full Hd",
+      "price_text": "Rp1.950.000",
+      "normalized_price": 1950000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Monitor Bulldozer 24\" Inch Vga + HDMI Full Hd",
+      "price_text": "Rp885.000",
+      "normalized_price": 885000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Monitor 17 Inch Square Lcd Led Brand Random Vga | Used Compute...",
+      "price_text": "Rp255.000",
+      "normalized_price": 255000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Monitor LED 16 inc",
+      "price_text": "Rp350.000",
+      "normalized_price": 350000
+    }
+  ]
+}

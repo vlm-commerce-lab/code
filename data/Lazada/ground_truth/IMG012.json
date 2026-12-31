@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG012",
+  "filename": "IMG012.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "LazMall Samsung Galaxy A17 Lte 4Gb/128Gb Official Samsung...",
+      "price_text": "Rp3.899.000",
+      "normalized_price": 3899000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Samsung Galaxy Z Fold8 12/256 12/512 Gb 16/1Tb Foldable...",
+      "price_text": "Rp28.499.000",
+      "normalized_price": 28499000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Special Promotion Samsung Galaxy A56 5g 8/256Gb - 12/256Gb | 50 M...",
+      "price_text": "Rp99.999",
+      "normalized_price": 99999
+    },
+    {
+      "card_position": 4,
+      "product_name": "Promo 11:11 Samsung Galaxy A17 [8/128Gb] - | Ai Smartphone |...",
+      "price_text": "Rp119.999",
+      "normalized_price": 119999
+    },
+    {
+      "card_position": 5,
+      "product_name": "Special Promotion 11:11[K Exclusive] Samsung Galaxy A07 Lte 4/128Gb -...",
+      "price_text": "Rp119.999",
+      "normalized_price": 119999
+    },
+    {
+      "card_position": 6,
+      "product_name": "samsung j2 prime siap pakai bonus sofcase",
+      "price_text": "Rp150.000",
+      "normalized_price": 150000
+    },
+    {
+      "card_position": 7,
+      "product_name": "LazMall Samsung Galaxy A07 4/64GB",
+      "price_text": "Rp2.019.000",
+      "normalized_price": 2019000
+    },
+    {
+      "card_position": 8,
+      "product_name": "SAMSUNG GALAXY GRAND PRIME HP SECOND ORIGINAL MURAH...",
+      "price_text": "Rp70.000",
+      "normalized_price": 70000
+    }
+  ]
+}

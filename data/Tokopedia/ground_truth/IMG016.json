@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG016",
+  "filename": "IMG016.png",
+  "source": "Tokopedia",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Samsung Galaxy A56 5G 12G...",
+      "price_text": "Rp2.689.000",
+      "normalized_price": 2689000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Samsung Galaxy A57 5G ...",
+      "price_text": "Rp8.233.800",
+      "normalized_price": 8233800
+    },
+    {
+      "card_position": 3,
+      "product_name": "Samsung Galaxy S26 FE (...",
+      "price_text": "Rp8.759.000",
+      "normalized_price": 8759000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Samsung Galaxy A18 4/128G...",
+      "price_text": "Rp3.999.000",
+      "normalized_price": 3999000
+    },
+    {
+      "card_position": 5,
+      "product_name": "[ rbs.gadget ] Samsung ...",
+      "price_text": "Rp8.233.800",
+      "normalized_price": 8233800
+    },
+    {
+      "card_position": 6,
+      "product_name": "Samsung Galaxy S26 ...",
+      "price_text": "Rp16.262.500",
+      "normalized_price": 16262500
+    },
+    {
+      "card_position": 7,
+      "product_name": "Samsung Galaxy A57 5G ...",
+      "price_text": "Rp9.401.700",
+      "normalized_price": 9401700
+    },
+    {
+      "card_position": 8,
+      "product_name": "Samsung Galaxy A27 5G ...",
+      "price_text": "Rp7.010.200",
+      "normalized_price": 7010200
+    },
+    {
+      "card_position": 9,
+      "product_name": "Samsung Galaxy A17 4/128 G...",
+      "price_text": "Rp3.751.600",
+      "normalized_price": 3751600
+    },
+    {
+      "card_position": 10,
+      "product_name": "Samsung Galaxy A57 5G 12G...",
+      "price_text": "Rp3.089.999",
+      "normalized_price": 3089999
+    }
+  ]
+}

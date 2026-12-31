@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG013",
+  "filename": "IMG013.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Samsung Galaxy J4 SM-J400G Ram 2/16 Hp Android murah normal siap...",
+      "price_text": "Rp200.000",
+      "normalized_price": 200000
+    },
+    {
+      "card_position": 2,
+      "product_name": "hp samsung Galaxy v normal siap pake second",
+      "price_text": "Rp155.000",
+      "normalized_price": 155000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Samsung Galaxy J2 Prime Sm-G532G Normal Ready to Use",
+      "price_text": "Rp200.000",
+      "normalized_price": 200000
+    },
+    {
+      "card_position": 4,
+      "product_name": "LazMall Samsung Galaxy A08 [4/128Gb] | Helio G99+ Processor...",
+      "price_text": "Rp3.379.000",
+      "normalized_price": 3379000
+    },
+    {
+      "card_position": 5,
+      "product_name": "LazMall Samsung 43\" FHD FE60E TV | HDR | OTS Lite | One UI Tizen |...",
+      "price_text": "Rp3.440.000",
+      "normalized_price": 3440000
+    },
+    {
+      "card_position": 6,
+      "product_name": "LazMall Samsung Galaxy A08 [4/64Gb] | Helio G99+ Processor...",
+      "price_text": "Rp2.819.000",
+      "normalized_price": 2819000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Samsung galaxy A04E & A03S RAM 4 GB ROM 64 GB KELENGKAPAN -...",
+      "price_text": "Rp1.300.000",
+      "normalized_price": 1300000
+    },
+    {
+      "card_position": 8,
+      "product_name": "LazMall Samsung Galaxy A07 4/64",
+      "price_text": "Rp2.428.000",
+      "normalized_price": 2428000
+    }
+  ]
+}

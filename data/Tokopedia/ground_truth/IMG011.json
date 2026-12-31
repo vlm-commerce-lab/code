@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG011",
+  "filename": "IMG011.png",
+  "source": "Tokopedia",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Thavia Gadget iPhone 13 & 14...",
+      "price_text": "Rp2.805.000",
+      "normalized_price": 2805000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Apple iPhone 11 - Ponsel ...",
+      "price_text": "Rp4.998.000",
+      "normalized_price": 4998000
+    },
+    {
+      "card_position": 3,
+      "product_name": "(RESMI) iPhone 17 Pro Max ...",
+      "price_text": "Rp25.999.000",
+      "normalized_price": 25999000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Iphone 12 Pro 128gb/256gb ...",
+      "price_text": "Rp5.695.000",
+      "normalized_price": 5695000
+    },
+    {
+      "card_position": 5,
+      "product_name": "IPHONE 13 128 256 512 GB ...",
+      "price_text": "Rp5.920.000",
+      "normalized_price": 5920000
+    },
+    {
+      "card_position": 6,
+      "product_name": "New Hp IP 15 Biasa Fullset ...",
+      "price_text": "Rp1.725.000",
+      "normalized_price": 1725000
+    },
+    {
+      "card_position": 7,
+      "product_name": "[Live Affiliate] iPhone 15 128G...",
+      "price_text": "Rp14.750.000",
+      "normalized_price": 14750000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Apple iPhone 15 512GB 256G...",
+      "price_text": "Rp15.349.000",
+      "normalized_price": 15349000
+    },
+    {
+      "card_position": 9,
+      "product_name": "[Secondhand] IPHONE 13 / 1...",
+      "price_text": "Rp5.350.000",
+      "normalized_price": 5350000
+    },
+    {
+      "card_position": 10,
+      "product_name": "iphone 15 promax 256gb ibox",
+      "price_text": "Rp3.975.000",
+      "normalized_price": 3975000
+    }
+  ]
+}

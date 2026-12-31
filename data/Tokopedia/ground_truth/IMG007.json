@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG007",
+  "filename": "IMG007.png",
+  "source": "Tokopedia",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "[Secondhand] iPhone 14 Pro ...",
+      "price_text": "Rp13.849.000",
+      "normalized_price": 13849000
+    },
+    {
+      "card_position": 2,
+      "product_name": "[Secondhand] iPhone 13 ex ...",
+      "price_text": "Rp8.449.000",
+      "normalized_price": 8449000
+    },
+    {
+      "card_position": 3,
+      "product_name": "[Secondhand] iPhone 15 ex ...",
+      "price_text": "Rp10.869.000",
+      "normalized_price": 10869000
+    },
+    {
+      "card_position": 4,
+      "product_name": "[Secondhand] iPhone 11 ex ...",
+      "price_text": "Rp4.461.649",
+      "normalized_price": 4461649
+    },
+    {
+      "card_position": 5,
+      "product_name": "[Bekas] iPhone13 128GB WIFI...",
+      "price_text": "Rp3.640.000",
+      "normalized_price": 3640000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Apple iPhone 15 Pro Max ...",
+      "price_text": "Rp3.575.000",
+      "normalized_price": 3575000
+    },
+    {
+      "card_position": 7,
+      "product_name": "[Secondhand] IPHONE 14 pro...",
+      "price_text": "Rp8.900.000",
+      "normalized_price": 8900000
+    },
+    {
+      "card_position": 8,
+      "product_name": "(RESMI) Apple iPhone 18 Pro ...",
+      "price_text": "Rp25.999.000",
+      "normalized_price": 25999000
+    },
+    {
+      "card_position": 9,
+      "product_name": "iPhone 13 256GB Resmi iBox ...",
+      "price_text": "Rp1.888.888",
+      "normalized_price": 1888888
+    },
+    {
+      "card_position": 10,
+      "product_name": "Apple iPhone 18 Pro 256GB ...",
+      "price_text": "Rp26.899.000",
+      "normalized_price": 26899000
+    }
+  ]
+}
