@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG008",
+  "filename": "IMG008.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Oppo A78 5g 8Gb/256Gb G88 5000 Mah 6.56 Inches",
+      "price_text": "Rp1.217.000",
+      "normalized_price": 1217000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Vivo Y17 Ram 8/256Gb Camera 50Mp Battery 5000Mah Sealed and with...",
+      "price_text": "Rp997.000",
+      "normalized_price": 997000
+    },
+    {
+      "card_position": 3,
+      "product_name": "LazFlash Oppo a5i 8/128 GB ram batrai 5000 mAh Snapdragon 6s Ge...",
+      "price_text": "Rp2.190.000",
+      "normalized_price": 2190000
+    },
+    {
+      "card_position": 4,
+      "product_name": "LazMall [NEW!] OPPO A6C 4GB/64GB & 4GB/128GB [7000Mah...",
+      "price_text": "Rp2.899.000",
+      "normalized_price": 2899000
+    },
+    {
+      "card_position": 5,
+      "product_name": "LazFlash LazMall OPPO A6c 4/64GB 4/128GB RAM 4GB+4GB...",
+      "price_text": "Rp2.899.000",
+      "normalized_price": 2899000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Smartphone A78 5g Ram 8/128 Gb and 8/256 Gb Fast Charging 33 Watt...",
+      "price_text": "Rp1.094.901",
+      "normalized_price": 1094901
+    },
+    {
+      "card_position": 7,
+      "product_name": "LazMall Samsung Galaxy A08 [4/64Gb] | Helio G99+ Processor...",
+      "price_text": "Rp2.819.000",
+      "normalized_price": 2819000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Vivo Y20S Ram 8/256Gb Fullset 12 Months Warranty Can Cod",
+      "price_text": "Rp1.099.000",
+      "normalized_price": 1099000
+    }
+  ]
+}

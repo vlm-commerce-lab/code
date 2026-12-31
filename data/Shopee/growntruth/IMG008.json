@@ -1,0 +1,68 @@
+
+{
+  "image_id": "IMG008",
+  "filename": "IMG008.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Second Like New Original iPhone 12 Pro Max...",
+      "price_text": "Rp2.700.000",
+      "normalized_price": 2700000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Iphone 11 Pro iInter 64GB kondisi batangan BH gant...",
+      "price_text": "Rp1.050.000",
+      "normalized_price": 1050000
+    },
+    {
+      "card_position": 3,
+      "product_name": "[Secondhand] iPhone 11 Pro Max ex iBox Beacukai...",
+      "price_text": "Rp2.069.700",
+      "normalized_price": 2069700
+    },
+    {
+      "card_position": 4,
+      "product_name": "( Second ) Iphone 13 PRO / 13 PROMAX 128GB I...",
+      "price_text": "Rp2.100.000",
+      "normalized_price": 2100000
+    },
+    {
+      "card_position": 5,
+      "product_name": "[COLLINS X ONETECH] APPLE iPhone 15 128GB...",
+      "price_text": "Rp2.569.800",
+      "normalized_price": 2569800
+    },
+    {
+      "card_position": 6,
+      "product_name": "iBox | iPhone 13 Series | 13 | 13 Pro | 13 Pro Max |...",
+      "price_text": "Rp2.440.006",
+      "normalized_price": 2440006
+    },
+    {
+      "card_position": 7,
+      "product_name": "iPhone 14 / iPhone 14 plus 512GB/256GB/128GB...",
+      "price_text": "Rp1.620.000",
+      "normalized_price": 1620000
+    },
+    {
+      "card_position": 8,
+      "product_name": "iPhone 14 128gb resmi iBox",
+      "price_text": "Rp1.620.000",
+      "normalized_price": 1620000
+    },
+    {
+      "card_position": 9,
+      "product_name": "iPhone 13 128GB 256GB Second Like New Inter & E...",
+      "price_text": "Rp1.736.700",
+      "normalized_price": 1736700
+    },
+    {
+      "card_position": 10,
+      "product_name": "Allingroupsemesta - [COLLINS] APPLE iPhone...",
+      "price_text": "Rp23.574.581",
+      "normalized_price": 23574581
+    }
+  ]
+}

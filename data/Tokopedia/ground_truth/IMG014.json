@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG014",
+  "filename": "IMG014.png",
+  "source": "Tokopedia",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "iPhone 14 Pro iBox - ...",
+      "price_text": "Rp4.800.000",
+      "normalized_price": 4800000
+    },
+    {
+      "card_position": 2,
+      "product_name": "(RESMI) Apple iPhone 15 ...",
+      "price_text": "Rp14.999.000",
+      "normalized_price": 14999000
+    },
+    {
+      "card_position": 3,
+      "product_name": "IPHONE 17 PRO MAX 256 512...",
+      "price_text": "Rp26.244.000",
+      "normalized_price": 26244000
+    },
+    {
+      "card_position": 4,
+      "product_name": "iPhone 13 128GB 256GB ...",
+      "price_text": "Rp5.789.000",
+      "normalized_price": 5789000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Apple iPhone 16 Garansi Res...",
+      "price_text": "Rp18.199.900",
+      "normalized_price": 18199900
+    },
+    {
+      "card_position": 6,
+      "product_name": "iphone 13 128gb resmi ibox",
+      "price_text": "Rp1.500.000",
+      "normalized_price": 1500000
+    },
+    {
+      "card_position": 7,
+      "product_name": "￼iPhone 16 PLUS /iPhone 16 ...",
+      "price_text": "Rp9.590.000",
+      "normalized_price": 9590000
+    },
+    {
+      "card_position": 8,
+      "product_name": "iPhone 13 128GB Second ...",
+      "price_text": "Rp5.750.000",
+      "normalized_price": 5750000
+    },
+    {
+      "card_position": 9,
+      "product_name": "iphone 15 128gb bekas ...",
+      "price_text": "Rp2.725.000",
+      "normalized_price": 2725000
+    },
+    {
+      "card_position": 10,
+      "product_name": "IPHONE 16 128 256 512 GB ...",
+      "price_text": "Rp14.288.400",
+      "normalized_price": 14288400
+    }
+  ]
+}

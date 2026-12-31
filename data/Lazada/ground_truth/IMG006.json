@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG006",
+  "filename": "IMG006.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Xiaomi Redmi 15C (8Gb/256Gb) | Large 6000Mah Battery with 33W...",
+      "price_text": "Rp155.000",
+      "normalized_price": 155000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Special Promotion 11:11[K Exclusive] Samsung Galaxy A07 Lte 4/128Gb -...",
+      "price_text": "Rp119.999",
+      "normalized_price": 119999
+    },
+    {
+      "card_position": 3,
+      "product_name": "Smartphone A78 5g Ram 8/256 Gb Fast Charging 33 Watt Supervooc 1...",
+      "price_text": "Rp1.044.906",
+      "normalized_price": 1044906
+    },
+    {
+      "card_position": 4,
+      "product_name": "Itel Power 80 4Gb/128Gb and 6Gb/128Gb - Rugged Smartphone |...",
+      "price_text": "Rp155.000",
+      "normalized_price": 155000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Smartphone Techno Spark 40 Ram 8/256 Gb 1 Year Warranty",
+      "price_text": "Rp1.644.901",
+      "normalized_price": 1644901
+    },
+    {
+      "card_position": 6,
+      "product_name": "LazMall realme P4 Lite 4GB+4GB* | 64GB (7000Mah Battery for Longer...",
+      "price_text": "Rp2.249.000",
+      "normalized_price": 2249000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Infinix Smart 20 4/64Gb & 4/128Gb - Official 1 Year Warranty",
+      "price_text": "Rp2.108.000",
+      "normalized_price": 2108000
+    },
+    {
+      "card_position": 8,
+      "product_name": "LazMall Samsung Galaxy A07 4/64GB",
+      "price_text": "Rp2.019.000",
+      "normalized_price": 2019000
+    }
+  ]
+}

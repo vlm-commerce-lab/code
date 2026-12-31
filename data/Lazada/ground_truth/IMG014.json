@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG014",
+  "filename": "IMG014.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "HP !!! Samsung Galaxy A13/A13 NFC Ram 4/128 GB & 6/128 GB-fullshet",
+      "price_text": "Rp1.600.000",
+      "normalized_price": 1600000
+    },
+    {
+      "card_position": 2,
+      "product_name": "SAMSUNG S7 EDGE 4/32GB EX SEIN FULLSET",
+      "price_text": "Rp2.016.900",
+      "normalized_price": 2016900
+    },
+    {
+      "card_position": 3,
+      "product_name": "Samsung Galaxy A07 [4GB + 64GB] [4GB + 128GB] | Power Pack bundle ...",
+      "price_text": "Rp1.734.250",
+      "normalized_price": 1734250
+    },
+    {
+      "card_position": 4,
+      "product_name": "SAMSUNG GALAXY A03S 4/64 GB - SAMSUNG A 03 S RAM 4GB ROM...",
+      "price_text": "Rp1.200.000",
+      "normalized_price": 1200000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Samsung Galaxy A05s 6/128GB Snapdragon 680",
+      "price_text": "Rp2.081.100",
+      "normalized_price": 2081100
+    },
+    {
+      "card_position": 6,
+      "product_name": "LazMall Samsung Galaxy A07 - 4/128Gb",
+      "price_text": "Rp3.011.000",
+      "normalized_price": 3011000
+    },
+    {
+      "card_position": 7,
+      "product_name": "SAMSUNG GALAXY A13 - 6gb/128gb - RESMI TERMURAH - [BISA COD]",
+      "price_text": "Rp1.687.000",
+      "normalized_price": 1687000
+    },
+    {
+      "card_position": 8,
+      "product_name": "LazFlash Samsung A07 8 + 8/ 256 GB Helio G99 50MP camera free...",
+      "price_text": "Rp2.040.000",
+      "normalized_price": 2040000
+    }
+  ]
+}

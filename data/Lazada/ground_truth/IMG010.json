@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG010",
+  "filename": "IMG010.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Samsung A57 5g (8/128) (8/256) & (12/256) - Remi Guarantee",
+      "price_text": "Rp199.000",
+      "normalized_price": 199000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Second 15 Plus 128Gb Original Inter",
+      "price_text": "Rp3.880.000",
+      "normalized_price": 3880000
+    },
+    {
+      "card_position": 3,
+      "product_name": "C75 elegant-4GB-Black",
+      "price_text": "Rp196.416",
+      "normalized_price": 196416
+    },
+    {
+      "card_position": 4,
+      "product_name": "HP Sec ON D Cheap Nokia 1174 & 1034 & 105 P ON Sel Basic Features...",
+      "price_text": "Rp49.990",
+      "normalized_price": 49990
+    },
+    {
+      "card_position": 5,
+      "product_name": "Redmi 5A Is Ready to Use",
+      "price_text": "Rp310.000",
+      "normalized_price": 310000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Samsung J2 Prime Normal Hp Ready to Use, Quality Second Hand",
+      "price_text": "Rp170.000",
+      "normalized_price": 170000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Samsung Galaxy s6810 fame/pocket/DLL mix normal second",
+      "price_text": "Rp100.000",
+      "normalized_price": 100000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Nokia 105 (Dual Sim) - Le NGK Ap Feature - Long-Lasting Battery - Du...",
+      "price_text": "Rp59.990",
+      "normalized_price": 59990
+    }
+  ]
+}

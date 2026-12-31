@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG015",
+  "filename": "IMG015.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "LazMall Samsung Galaxy Tab A11 - 4/64GB (WIFI)",
+      "price_text": "Rp2.512.000",
+      "normalized_price": 2512000
+    },
+    {
+      "card_position": 2,
+      "product_name": "LazFlash Samsung A07, 6000 Mah Battery, Helio G99 Official Warranty ...",
+      "price_text": "Rp2.040.000",
+      "normalized_price": 2040000
+    },
+    {
+      "card_position": 3,
+      "product_name": "LazFlash Samsung A06 12 + 128 GB (6 + 6 GB) HP gaming Helio G85...",
+      "price_text": "Rp2.040.000",
+      "normalized_price": 2040000
+    },
+    {
+      "card_position": 4,
+      "product_name": "LazFlash Samsung A07 4Gb Ram 128Gb Rom Helio G99 50Mp Camer...",
+      "price_text": "Rp2.040.000",
+      "normalized_price": 2040000
+    },
+    {
+      "card_position": 5,
+      "product_name": "BIG SALE !! Samsung Galaxy A05 6/128GB-4/128GB-4/64GB- Process...",
+      "price_text": "Rp1.785.000",
+      "normalized_price": 1785000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Samsung Galaxy S10E - Ram 6Gb/128Gb - K ON in Excellent...",
+      "price_text": "Rp1.800.000",
+      "normalized_price": 1800000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Samsung Galaxy A56 5g 12Gb 256Gb Exynos 1580 50Mp Ois 5000Mah 45...",
+      "price_text": "Rp3.800.000",
+      "normalized_price": 3800000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Samsung A07 4/128 Gb, 50 Mp Camera Free Travel Adapter 1 Year...",
+      "price_text": "Rp2.045.000",
+      "normalized_price": 2045000
+    }
+  ]
+}

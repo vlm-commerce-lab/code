@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG007",
+  "filename": "IMG007.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Cheap and Cheerful, J2 Prime Second, Normal Condition//Ready to Use, C...",
+      "price_text": "Rp199.990",
+      "normalized_price": 199990
+    },
+    {
+      "card_position": 2,
+      "product_name": "Cheap Sale on Samsung J2Prem Hp Normal Hp Ready to Use Quality...",
+      "price_text": "Rp155.000",
+      "normalized_price": 155000
+    },
+    {
+      "card_position": 3,
+      "product_name": "samsung galaxy y handphone S5360 normal second siap pakai",
+      "price_text": "Rp100.000",
+      "normalized_price": 100000
+    },
+    {
+      "card_position": 4,
+      "product_name": "SMARTPHONE ANDROID GALAXY A14 RAM 6/128 GB GARANSI 1...",
+      "price_text": "Rp1.339.909",
+      "normalized_price": 1339909
+    },
+    {
+      "card_position": 5,
+      "product_name": "LazFlash Smartphone A78 5g Ram 8/256 Gb Fast Charging 33 Watt...",
+      "price_text": "Rp1.089.901",
+      "normalized_price": 1089901
+    },
+    {
+      "card_position": 6,
+      "product_name": "Tecno Spark 40 8/256GB LTE 50MP Kamera 6.67 inches IPS LCD Garansi ...",
+      "price_text": "Rp1.889.000",
+      "normalized_price": 1889000
+    },
+    {
+      "card_position": 7,
+      "product_name": "LazFlash SMARTPHONE Y20S RAM 8/256 GB GARANSI 1 TAHUN GRESS...",
+      "price_text": "Rp1.009.901",
+      "normalized_price": 1009901
+    },
+    {
+      "card_position": 8,
+      "product_name": "Hp Redmi 15C Nfc Ram 8/256Gb Battery 6000Mah Screen 6.74Inch...",
+      "price_text": "Rp1.987.000",
+      "normalized_price": 1987000
+    }
+  ]
+}

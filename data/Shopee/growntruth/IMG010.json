@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG010",
+  "filename": "IMG010.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Mall | ORI Samsung AC Neo Alpha Inverter AR40F...",
+      "price_text": "Rp3.599.000",
+      "normalized_price": 3599000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Star AC SAMSUNG 1/2 PK NEO ALPHA INVERTER 38...",
+      "price_text": "Rp3.840.000",
+      "normalized_price": 3840000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Samsung Remote LED TV Original BN59-01199G...",
+      "price_text": "Rp176.000",
+      "normalized_price": 176000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Star+ Mesin Cuci Samsung WA-70H4200SW / WA 70...",
+      "price_text": "Rp2.999.900",
+      "normalized_price": 2999900
+    },
+    {
+      "card_position": 5,
+      "product_name": "Star+ Remote Smart TV Samsung LCD LED Smart...",
+      "price_text": "Rp14.602",
+      "normalized_price": 14602
+    },
+    {
+      "card_position": 6,
+      "product_name": "Star+ AC Samsung 1/2 PK Inverter NEO Alpha Invert...",
+      "price_text": "Rp3.579.000",
+      "normalized_price": 3579000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Star+ [Pasti Asli] SAMSUNG Remot Remote Crystal UH...",
+      "price_text": "Rp699.000",
+      "normalized_price": 699000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Mall | ORI SAMSUNG Kulkas 2 Pintu RT19M300BGS 21...",
+      "price_text": "Rp4.199.000",
+      "normalized_price": 4199000
+    },
+    {
+      "card_position": 9,
+      "product_name": "Star+ SAMSUNG WW90T504DTT Mesin Cu...",
+      "price_text": "Rp5.725.000",
+      "normalized_price": 5725000
+    },
+    {
+      "card_position": 10,
+      "product_name": "Remot Remote TV Samsung LCD LED Smart...",
+      "price_text": "Rp12.444",
+      "normalized_price": 12444
+    }
+  ]
+}

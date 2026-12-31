@@ -1,0 +1,68 @@
+
+{
+  "image_id": "IMG001",
+  "filename": "IMG001.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "iphone 13 128GB Garansi Resmi 1 Tahun - iPhone 1...",
+      "price_text": "Rp2.475.000",
+      "normalized_price": 2475000
+    },
+    {
+      "card_position": 2,
+      "product_name": "APPLE iPhone 15 + 15 Plus 128GB 256GB 512GB...",
+      "price_text": "Rp6.461.000",
+      "normalized_price": 6461000
+    },
+    {
+      "card_position": 3,
+      "product_name": "iphone 11 pro 256",
+      "price_text": "Rp1.440.000",
+      "normalized_price": 1440000
+    },
+    {
+      "card_position": 4,
+      "product_name": "[Secondhand] iPhone 13ProMax / iPhone 13pro...",
+      "price_text": "Rp2.154.000",
+      "normalized_price": 2154000
+    },
+    {
+      "card_position": 5,
+      "product_name": "IPHONE XR 64 128 256 GB SECOND MULUS INTER...",
+      "price_text": "Rp954.600",
+      "normalized_price": 954600
+    },
+    {
+      "card_position": 6,
+      "product_name": "iphone 13 128GB Garansi Resmi Indonesia Segel...",
+      "price_text": "Rp2.444.700",
+      "normalized_price": 2444700
+    },
+    {
+      "card_position": 7,
+      "product_name": "Apple iPhone 15 Pro Max 256GB Biru Titanium -...",
+      "price_text": "Rp720.000",
+      "normalized_price": 720000
+    },
+    {
+      "card_position": 8,
+      "product_name": "iphone 13 128/256/152 Bea cukai",
+      "price_text": "Rp699.000",
+      "normalized_price": 699000
+    },
+    {
+      "card_position": 9,
+      "product_name": "Iphone 14 Second fullset ibox",
+      "price_text": "Rp900.000",
+      "normalized_price": 900000
+    },
+    {
+      "card_position": 10,
+      "product_name": "[ JKT ] Apple iPhone 15 128GB Garansi Resmi -...",
+      "price_text": "Rp7.749.500",
+      "normalized_price": 7749500
+    }
+  ]
+}

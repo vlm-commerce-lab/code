@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG020",
+  "filename": "IMG020.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Mall | ORI SAMSUNG HW T420 Soundbar 2.1ch...",
+      "price_text": "Rp1.734.900",
+      "normalized_price": 1734900
+    },
+    {
+      "card_position": 2,
+      "product_name": "Star+ MESIN CUCI SAMSUNG WA90H4200S...",
+      "price_text": "Rp3.370.000",
+      "normalized_price": 3370000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Star+ BACKLIGHT TV LED SAMSUNG 49 INCH -...",
+      "price_text": "Rp174.998",
+      "normalized_price": 174998
+    },
+    {
+      "card_position": 4,
+      "product_name": "Mall | ORI SAMSUNG Crystal U8000F 4K UHD Smart TV...",
+      "price_text": "Rp5.699.000",
+      "normalized_price": 5699000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Star+ SAMSUNG MESIN CUCI 1 TABUNG / TOP...",
+      "price_text": "Rp3.166.000",
+      "normalized_price": 3166000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Star+ SAMSUNG WD13BB944DGESE...",
+      "price_text": "Rp11.625.000",
+      "normalized_price": 11625000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Star+ MESIN CUCI SAMSUNG 7KG - 1 TABUN...",
+      "price_text": "Rp2.665.000",
+      "normalized_price": 2665000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Star+ Samsung SMART TV Digital 43 Inch U8000F / 4...",
+      "price_text": "Rp4.488.400",
+      "normalized_price": 4488400
+    },
+    {
+      "card_position": 9,
+      "product_name": "Star+ SAMSUNG RT42CG6420B1SE / RT42...",
+      "price_text": "Rp8.649.000",
+      "normalized_price": 8649000
+    },
+    {
+      "card_position": 10,
+      "product_name": "Star+ SAMSUNG RT20FARWDSA / RT20...",
+      "price_text": "Rp4.149.000",
+      "normalized_price": 4149000
+    }
+  ]
+}

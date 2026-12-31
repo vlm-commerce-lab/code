@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG018",
+  "filename": "IMG018.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Star+ Power Bank Future OS3X 5600 MAH...",
+      "price_text": "Rp165.000",
+      "normalized_price": 165000
+    },
+    {
+      "card_position": 2,
+      "product_name": "Star Mesin Cuci Samsung 2 tabung 8,5kg WT-...",
+      "price_text": "Rp2.689.000",
+      "normalized_price": 2689000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Star+ SAMSUNG RT25FARBDB1 Kulkas Du...",
+      "price_text": "Rp6.225.000",
+      "normalized_price": 6225000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Mall | ORI SAMSUNG Odyssey Neo G7 S43CG7...",
+      "price_text": "Rp8.590.900",
+      "normalized_price": 8590900
+    },
+    {
+      "card_position": 5,
+      "product_name": "Mall | ORI MESIN CUCI 1 Tabung Top Loading...",
+      "price_text": "Rp3.226.410",
+      "normalized_price": 3226410
+    },
+    {
+      "card_position": 6,
+      "product_name": "Star KULKAS SAMSUNG 2 PINTU 203 L - RT 19M...",
+      "price_text": "Rp4.260.000",
+      "normalized_price": 4260000
+    },
+    {
+      "card_position": 7,
+      "product_name": "Mall | ORI Samsung RT19M300BGS Kulkas 2...",
+      "price_text": "Rp3.689.000",
+      "normalized_price": 3689000
+    },
+    {
+      "card_position": 8,
+      "product_name": "Mall | ORI Samsung TV UA43M1EHAKXXD |...",
+      "price_text": "Rp4.499.000",
+      "normalized_price": 4499000
+    },
+    {
+      "card_position": 9,
+      "product_name": "Star+ SAMSUNG MESIN CUCI 1 TABUNG / TOP...",
+      "price_text": "Rp2.968.000",
+      "normalized_price": 2968000
+    },
+    {
+      "card_position": 10,
+      "product_name": "Star MESIN CUCI Samsung 2 Tabung WT85H3210MB...",
+      "price_text": "Rp2.595.000",
+      "normalized_price": 2595000
+    }
+  ]
+}

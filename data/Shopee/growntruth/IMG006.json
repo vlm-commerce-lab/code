@@ -1,0 +1,68 @@
+
+{
+  "image_id": "IMG006",
+  "filename": "IMG006.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "( Second ) Iphone 13 PRO / 13 PROMAX 128GB I...",
+      "price_text": "Rp2.100.000",
+      "normalized_price": 2100000
+    },
+    {
+      "card_position": 2,
+      "product_name": "iphone 13 128 GB",
+      "price_text": "Rp1.737.000",
+      "normalized_price": 1737000
+    },
+    {
+      "card_position": 3,
+      "product_name": "[Secondhand] iPhone 11 Pro Max ex iBox Beacukai...",
+      "price_text": "Rp2.069.700",
+      "normalized_price": 2069700
+    },
+    {
+      "card_position": 4,
+      "product_name": "(RESMI) Apple iPhone 15 128GB 256GB 512GB Blac...",
+      "price_text": "Rp3.929.700",
+      "normalized_price": 3929700
+    },
+    {
+      "card_position": 5,
+      "product_name": "UP GADGET - IPHONE 15 - 128GB / 256GB - NEW -...",
+      "price_text": "Rp4.873.500",
+      "normalized_price": 4873500
+    },
+    {
+      "card_position": 6,
+      "product_name": "[ Live ] Apple iPhone 17 - iPhone 16 - iPhone 15 |...",
+      "price_text": "Rp4.327.200",
+      "normalized_price": 4327200
+    },
+    {
+      "card_position": 7,
+      "product_name": "[ FS ] Apple iPhone 16 128GB 256GB 52GB...",
+      "price_text": "Rp8.249.500",
+      "normalized_price": 8249500
+    },
+    {
+      "card_position": 8,
+      "product_name": "iPhone 14 128gb resmi iBox",
+      "price_text": "Rp1.620.000",
+      "normalized_price": 1620000
+    },
+    {
+      "card_position": 9,
+      "product_name": "iBox | iPhone 13 Series | 13 | 13 Pro | 13 Pro Max |...",
+      "price_text": "Rp2.440.006",
+      "normalized_price": 2440006
+    },
+    {
+      "card_position": 10,
+      "product_name": "[COLLINS X ONETECH] APPLE iPhone 15 128GB...",
+      "price_text": "Rp2.569.800",
+      "normalized_price": 2569800
+    }
+  ]
+}

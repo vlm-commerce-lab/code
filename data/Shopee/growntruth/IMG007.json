@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG007",
+  "filename": "IMG007.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "[Secondhand] iPhone 12 Mini ex iBox Beacukai IME...",
+      "price_text": "Rp1.634.700",
+      "normalized_price": 1634700
+    },
+    {
+      "card_position": 2,
+      "product_name": "(RESMI) iPhone 15 128GB 256GB 512GB Black Blue...",
+      "price_text": "Rp4.589.700",
+      "normalized_price": 4589700
+    },
+    {
+      "card_position": 3,
+      "product_name": "[Secondhand] IPHONE 13 / 13 Mini RAM 128GB 256G...",
+      "price_text": "Rp1.635.000",
+      "normalized_price": 1635000
+    },
+    {
+      "card_position": 4,
+      "product_name": "iphone 12 pro max",
+      "price_text": "Rp2.190.000",
+      "normalized_price": 2190000
+    },
+    {
+      "card_position": 5,
+      "product_name": "iPhone 14 PM 256Gb iBox - Smartphone dengan...",
+      "price_text": "Rp1.200.000",
+      "normalized_price": 1200000
+    },
+    {
+      "card_position": 6,
+      "product_name": "IPHONE 12 PROMAX 128/256/512 GB...",
+      "price_text": "Rp1.920.000",
+      "normalized_price": 1920000
+    },
+    {
+      "card_position": 7,
+      "product_name": "UP GADGET - IPHONE 15 - 128GB / 256GB - NEW -...",
+      "price_text": "Rp4.873.500",
+      "normalized_price": 4873500
+    },
+    {
+      "card_position": 8,
+      "product_name": "[ Live ] Apple iPhone 17 - iPhone 16 - iPhone 15 |...",
+      "price_text": "Rp4.327.200",
+      "normalized_price": 4327200
+    },
+    {
+      "card_position": 9,
+      "product_name": "Iphone 12 promax 128gb / 256gb - 128gb wifi only,...",
+      "price_text": "Rp1.710.000",
+      "normalized_price": 1710000
+    },
+    {
+      "card_position": 10,
+      "product_name": "Iphone 13 128Gb / 256Gb / 512Gb Second Fullset -...",
+      "price_text": "Rp1.620.000",
+      "normalized_price": 1620000
+    }
+  ]
+}

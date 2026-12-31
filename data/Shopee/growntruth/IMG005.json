@@ -1,0 +1,68 @@
+
+{
+  "image_id": "IMG005",
+  "filename": "IMG005.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "iphone 12 pro max",
+      "price_text": "Rp2.190.000",
+      "normalized_price": 2190000
+    },
+    {
+      "card_position": 2,
+      "product_name": "SECOND IPHONE 12 PRO MULUS LIKE NEW - GREY,...",
+      "price_text": "Rp1.980.000",
+      "normalized_price": 1980000
+    },
+    {
+      "card_position": 3,
+      "product_name": "iPhone 14 PM 256Gb iBox - Smartphone dengan...",
+      "price_text": "Rp1.200.000",
+      "normalized_price": 1200000
+    },
+    {
+      "card_position": 4,
+      "product_name": "IPHONE 12 PROMAX 128/256/512 GB...",
+      "price_text": "Rp1.920.000",
+      "normalized_price": 1920000
+    },
+    {
+      "card_position": 5,
+      "product_name": "IPHONE 11 64GB - Putih",
+      "price_text": "Rp1.950.000",
+      "normalized_price": 1950000
+    },
+    {
+      "card_position": 6,
+      "product_name": "Iphone 11 Pro inter 64GB kondisi batangan BH gant...",
+      "price_text": "Rp1.050.000",
+      "normalized_price": 1050000
+    },
+    {
+      "card_position": 7,
+      "product_name": "(RESMI) iPhone 15 128GB 256GB 512GB Black Blue...",
+      "price_text": "Rp4.589.700",
+      "normalized_price": 4589700
+    },
+    {
+      "card_position": 8,
+      "product_name": "Second Like New Original iPhone 12 Pro Max...",
+      "price_text": "Rp2.700.000",
+      "normalized_price": 2700000
+    },
+    {
+      "card_position": 9,
+      "product_name": "Iphone 12 promax 128gb / 256gb - 128gb wifi only,...",
+      "price_text": "Rp1.710.000",
+      "normalized_price": 1710000
+    },
+    {
+      "card_position": 10,
+      "product_name": "[Secondhand] iPhone 12 Mini ex iBox Beacukai IME...",
+      "price_text": "Rp1.634.700",
+      "normalized_price": 1634700
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG025",
+  "filename": "IMG025.png",
+  "source": "Shopee",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "TICON SAMSUNG UE40J6300 BN41-022229...",
+      "price_text": "Rp213.750",
+      "normalized_price": 213750
+    },
+    {
+      "card_position": 2,
+      "product_name": "BOARD AV SAMSUNG TV-UA65KS8800-...",
+      "price_text": "Rp617.500",
+      "normalized_price": 617500
+    },
+    {
+      "card_position": 3,
+      "product_name": "PSU-POWER SUPPLY-PSLV301501V-LCD40...",
+      "price_text": "Rp332.500",
+      "normalized_price": 332500
+    },
+    {
+      "card_position": 4,
+      "product_name": "PSU POWER SUPPLY SAMSUNG BN44-00864A...",
+      "price_text": "Rp285.000",
+      "normalized_price": 285000
+    },
+    {
+      "card_position": 5,
+      "product_name": "Mall | ORI REMOTE TV SAMSUNG LCD LED AA59...",
+      "price_text": "Rp16.250",
+      "normalized_price": 16250
+    },
+    {
+      "card_position": 6,
+      "product_name": "PSU REGULATOR POWER SUPPLY LCD TV SAMSUN...",
+      "price_text": "Rp142.500",
+      "normalized_price": 142500
+    },
+    {
+      "card_position": 7,
+      "product_name": "Mall | ORI Electrolux Microwave EMM20K22BA...",
+      "price_text": "Rp1.463.000",
+      "normalized_price": 1463000
+    },
+    {
+      "card_position": 8,
+      "product_name": "&USB C Type c to HDMI-compatible 4K Adapter...",
+      "price_text": "Rp286.541",
+      "normalized_price": 286541
+    },
+    {
+      "card_position": 9,
+      "product_name": "PAPAN TICON SAMSUNG - V500DK2_CQS1 -...",
+      "price_text": "Rp285.000",
+      "normalized_price": 285000
+    },
+    {
+      "card_position": 10,
+      "product_name": "Star+ [ORIGINAL 100%] PAKET Digital Set Top Box...",
+      "price_text": "Rp62.999",
+      "normalized_price": 62999
+    }
+  ]
+}

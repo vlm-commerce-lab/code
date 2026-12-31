@@ -1,0 +1,55 @@
+{
+  "image_id": "IMG004",
+  "filename": "IMG004.png",
+  "source": "Lazada",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "iPhone 45 Button Mobile Phone Toy / Children's Educational Hand Phone...",
+      "price_text": "Rp31.900",
+      "normalized_price": 31900
+    },
+    {
+      "card_position": 2,
+      "product_name": "Hp Ip17 Pro Max Hdc New 99% Android11 Guarantee Can Be in...",
+      "price_text": "Rp1.988.099",
+      "normalized_price": 1988099
+    },
+    {
+      "card_position": 3,
+      "product_name": "Second Ib0X 11 64Gb Id a",
+      "price_text": "Rp3.880.000",
+      "normalized_price": 3880000
+    },
+    {
+      "card_position": 4,
+      "product_name": "iPhone 6 Minus the Battery Is Broken, the Lcd Screen Is Cracked Like in the...",
+      "price_text": "Rp250.000",
+      "normalized_price": 250000
+    },
+    {
+      "card_position": 5,
+      "product_name": "iPhone 11 | 11 Pro | 11 Pro Max | 12 | 12 Pro | 12 Pro Max | 13 | 13 Pro | 13...",
+      "price_text": "Rp87.500",
+      "normalized_price": 87500
+    },
+    {
+      "card_position": 6,
+      "product_name": "12.12 Promo Samsung Galaxy A17 [8/128Gb] - | Smartphone ON with ...",
+      "price_text": "Rp99.999",
+      "normalized_price": 99999
+    },
+    {
+      "card_position": 7,
+      "product_name": "12.12 Special Promo Infinix Smart 20 4/64Gb - up to 8Gb Extended Ram -...",
+      "price_text": "Rp98.500",
+      "normalized_price": 98500
+    },
+    {
+      "card_position": 8,
+      "product_name": "￼ Xiaomi Poco C75 Ram 8/256Gb Nfc Smartphone 6.88\" 120Hz 50Mp ...",
+      "price_text": "Rp155.000",
+      "normalized_price": 155000
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "image_id": "IMG019",
+  "filename": "IMG019.png",
+  "source": "Tokopedia",
+  "products": [
+    {
+      "card_position": 1,
+      "product_name": "Samsung Galaxy S24 Ultra ...",
+      "price_text": "Rp6.974.999",
+      "normalized_price": 6974999
+    },
+    {
+      "card_position": 2,
+      "product_name": "BISA AMBIL - Samsung Galax...",
+      "price_text": "Rp3.255.000",
+      "normalized_price": 3255000
+    },
+    {
+      "card_position": 3,
+      "product_name": "Samsung Galaxy A17 4G LTE ...",
+      "price_text": "Rp4.041.000",
+      "normalized_price": 4041000
+    },
+    {
+      "card_position": 4,
+      "product_name": "Samsung Galaxy S25 FE ...",
+      "price_text": "Rp9.421.200",
+      "normalized_price": 9421200
+    },
+    {
+      "card_position": 5,
+      "product_name": "Samsung Mesin Cuci 9kg ...",
+      "price_text": "Rp2.998.200",
+      "normalized_price": 2998200
+    },
+    {
+      "card_position": 6,
+      "product_name": "[Garansi 12 Bulan] Galaxy  S-...",
+      "price_text": "Rp1.475.100",
+      "normalized_price": 1475100
+    },
+    {
+      "card_position": 7,
+      "product_name": "Samsung Galaxy A07 LTE ...",
+      "price_text": "Rp3.268.700",
+      "normalized_price": 3268700
+    },
+    {
+      "card_position": 8,
+      "product_name": "[ Gratis Ongkir ] Samsung ...",
+      "price_text": "Rp1.989.000",
+      "normalized_price": 1989000
+    },
+    {
+      "card_position": 9,
+      "product_name": "Extra Value | Galaxy S,25 Ultr...",
+      "price_text": "Rp1.475.100",
+      "normalized_price": 1475100
+    },
+    {
+      "card_position": 10,
+      "product_name": "SAMSUNG GALAXY A07 LTE ...",
+      "price_text": "Rp3.425.000",
+      "normalized_price": 3425000
+    }
+  ]
+}
